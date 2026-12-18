@@ -10,5 +10,7 @@
     <h2>GitHub Practical Project</h2>
     <p>My First GitHub Project</p>
     <p>This line is created by deepa</p>
+    <p>this is My First GitHub Project</p>
+    <p>This line is created by Kavin MD</p>
 </body>
 </html>
